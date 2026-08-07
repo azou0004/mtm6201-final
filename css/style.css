@@ -1,0 +1,152 @@
+:root {
+    --primary-color: #2f6b3b;
+    --secondary-color: #e8f3e8;
+    --light-color: #ffffff;
+    --dark-color: #222222;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+}
+
+/* Header */
+
+.navbar {
+    background-color: var(--light-color);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--dark-color);
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--primary-color);
+}
+
+/* Hero */
+
+.hero {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    color: var(--light-color);
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero h1 {
+    color: var(--light-color);
+    font-weight: bold;
+}
+
+/* Featured Dishes */
+
+.featured h2,
+.sustainability h2,
+.menu-heading h1,
+.reservation-heading h1 {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.featured img,
+.menu-section img,
+.sustainability img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+/* Sustainability */
+
+.sustainability {
+    background-color: var(--secondary-color);
+}
+
+/* Buttons */
+
+.btn-success {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: 0.3s;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    opacity: 0.85;
+}
+
+/* Menu */
+
+.menu-heading {
+    background-color: var(--secondary-color);
+}
+
+.menu-section h2 {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Reservations */
+
+.reservation-heading {
+    background-color: var(--secondary-color);
+}
+
+.reservation-form form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+footer a {
+    color: var(--light-color);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover,
+footer a:focus {
+    text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .hero {
+        background-image: url("../images/hero-small.jpg");
+        min-height: 280px;
+        padding: 3rem 1rem;
+    }
+
+    .menu-section {
+        text-align: center;
+    }
+
+    .menu-section h2 {
+        margin-top: 1rem;
+    }
+}
